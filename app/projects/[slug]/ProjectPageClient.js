@@ -103,10 +103,18 @@ export default function ProjectPageClient({ project, prev, next }) {
               <ArrowLeft size={16} className="group-hover:-translate-x-0.5 transition-transform" />
               <span className="text-sm font-medium">Back</span>
             </Link>
+            <a href="#" className="flex items-center gap-3 group">
+              {/* Logo */}
+              <img src="/images/Marchitect-logo.webp" alt="M-Architect Logo" className="w-10 h-10 object-contain" />
 
-            <Link href="/" className="font-display text-xl font-semibold text-wood-800">
-              M-Architect
-            </Link>
+              {/* Text */}
+              <div className="flex flex-col leading-none">
+                <span className="text-xl sm:text-2xl font-semibold text-black/90 tracking-wide">M-Architect</span>
+                <span className="text-[9px] sm:text-[10px] font-mono tracking-[0.25em] text-black/70 uppercase mt-0.5">
+                  Solution Providers
+                </span>
+              </div>
+            </a>
 
             <Link
               href="/#contact"
