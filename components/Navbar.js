@@ -7,7 +7,7 @@ const links = [
   { label: "About", href: "#why-us" },
   { label: "Services", href: "#services" },
   { label: "Process", href: "#process" },
-  { label: "Portfolio", href: "#portfolio" },
+  { label: "Portfolio", href: "#project-showcase" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -40,13 +40,17 @@ export default function Navbar() {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 h-16 sm:h-18 flex items-center justify-between">
         {/* Logo */}
-        <a href="#" className="flex flex-col leading-none group">
-          <span className="font-display text-xl sm:text-2xl font-semibold text-wood-800 tracking-wide">
-            M-Architect
-          </span>
-          <span className="text-[9px] sm:text-[10px] font-mono tracking-[0.25em] text-wood-500 uppercase mt-0.5">
-            Solution Providers
-          </span>
+        <a href="#" className="flex items-center gap-3 group">
+          {/* Logo */}
+          <img src="/images/Marchitect-logo.webp" alt="M-Architect Logo" className="w-10 h-10 object-contain" />
+
+          {/* Text */}
+          <div className="flex flex-col leading-none">
+            <span className="text-xl sm:text-2xl font-semibold text-black/90 tracking-wide">M-Architect</span>
+            <span className="text-[9px] sm:text-[10px] font-mono tracking-[0.25em] text-black/70 uppercase mt-0.5">
+              Solution Providers
+            </span>
+          </div>
         </a>
 
         {/* Desktop nav */}

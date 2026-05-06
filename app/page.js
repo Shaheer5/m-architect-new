@@ -11,6 +11,7 @@ import ProjectsSlideshow from "@/components/ProjectsSlideshow";
 import OngoingProjects from "@/components/OngoingProjects";
 import Services2 from "@/components/Services2";
 import ProjectShowcase from "@/components/ProjectShowcase";
+import About from "@/components/About";
 
 export default function Home() {
   return (
@@ -19,6 +20,7 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
+        <About />
         {/* <Services /> */}
         <Services2 />
         <ProjectShowcase />

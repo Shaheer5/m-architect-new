@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import { allProjects, getProjectBySlug } from "@/lib/projects";
 import ProjectPageClient from "./ProjectPageClient";
+import Footer from "@/components/Footer";
 
 // Generate static params for all projects
 export async function generateStaticParams() {
@@ -29,5 +30,10 @@ export default async function ProjectPage({ params }) {
   const prev = index > 0 ? allProjects[index - 1] : null;
   const next = index < allProjects.length - 1 ? allProjects[index + 1] : null;
 
-  return <ProjectPageClient project={project} prev={prev} next={next} />;
+  return (
+    <>
+      <ProjectPageClient project={project} prev={prev} next={next} />;
+      <Footer />
+    </>
+  );
 }

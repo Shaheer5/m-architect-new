@@ -31,7 +31,22 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 sm:gap-12 mb-12 sm:mb-16">
           {/* BRAND */}
           <div className="lg:col-span-1">
-            <div className="font-display text-2xl sm:text-3xl text-cream font-light mb-1">M-Architect</div>
+            <a href="#" className="flex items-center gap-3 group mb-2">
+              {/* Logo */}
+              <img
+                src="/images/Marchitect-logo.webp"
+                alt="M-Architect Logo"
+                className="w-10 h-10 object-contain invert-100"
+              />
+
+              {/* Text */}
+              <div className="flex flex-col leading-none">
+                <span className="text-xl sm:text-2xl font-semibold text-cream tracking-wide">M-Architect</span>
+                <span className="text-[9px] sm:text-[10px] font-mono tracking-[0.25em] text-cream uppercase mt-0.5">
+                  Solution Providers
+                </span>
+              </div>
+            </a>
 
             <div className="text-[10px] sm:text-xs font-mono tracking-[0.25em] text-wood-500 uppercase mb-5 sm:mb-6">
               Pvt. Ltd
@@ -109,7 +124,7 @@ export default function Footer() {
 
               <div>
                 <div className="text-wood-600 text-xs mb-1">Location</div>
-                Saudi Arabia · Pakistan · International
+                Makkah - Saudi Arabia · Pakistan · International
               </div>
             </div>
           </div>

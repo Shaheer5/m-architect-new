@@ -4,7 +4,7 @@ import { Mail, Phone, MapPin, Globe, Upload, X, ImageIcon } from "lucide-react";
 import { useState, useRef, useCallback } from "react";
 
 const info = [
-  { icon: MapPin, label: "Location", value: "Saudi Arabia · Pakistan · International" },
+  { icon: MapPin, label: "Location", value: "Makkah - Saudi Arabia · Pakistan · International" },
   { icon: Mail, label: "Email", value: "info@m-architectpvt.com" },
   { icon: Phone, label: "Phone", value: "+966 50 569 6040" },
   { icon: Globe, label: "Website", value: "www.m-architectpvt.com" },
@@ -80,6 +80,22 @@ export default function Contact() {
             </p>
 
             <div className="flex flex-col gap-5 sm:gap-6">
+              <a href="#" className="flex items-center gap-3 group mb-2">
+                {/* Logo */}
+                <img
+                  src="/images/Marchitect-logo.webp"
+                  alt="M-Architect Logo"
+                  className="w-10 h-10 object-contain"
+                />
+
+                {/* Text */}
+                <div className="flex flex-col leading-none">
+                  <span className="text-xl sm:text-2xl font-semibold text-wood-800 tracking-wide">M-Architect</span>
+                  <span className="text-[9px] sm:text-[10px] font-mono tracking-[0.25em] text-wood-600 uppercase mt-0.5">
+                    Solution Providers
+                  </span>
+                </div>
+              </a>
               {info.map((item, i) => (
                 <div key={item.label} className={`reveal reveal-delay-${i + 2} flex items-center gap-3 sm:gap-4`}>
                   <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-wood-100 flex items-center justify-center shrink-0">
@@ -99,7 +115,7 @@ export default function Contact() {
           {/* ── RIGHT FORM ── */}
           <div className="reveal reveal-delay-2">
             <div className="bg-wood-800 rounded-2xl sm:rounded-3xl p-6 sm:p-8 lg:p-10 shadow-xl">
-              <h3 className="font-display text-xl sm:text-2xl text-cream mb-6 sm:mb-8 font-light">Send a Message</h3>
+              <h3 className="font-display text-xl sm:text-2xl text-cream mb-6 sm:mb-8 font-light">Send us a Message</h3>
 
               {submitted ? (
                 /* ── SUCCESS STATE ── */

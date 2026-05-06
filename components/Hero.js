@@ -3,7 +3,15 @@
 import { useEffect, useState } from "react";
 import { ArrowDown, MapPin } from "lucide-react";
 
-const images = ["/images/hero-bg.webp", "/images/hero-bg.webp", "/images/hero-bg.webp", "/images/hero-bg.webp"];
+const images = [
+  "/images/Abu_Ali_Madhmi.webp",
+  "/images/Barnei_Cafe_Naseem_Jeddah.webp",
+  "/images/CASTELLO1.webp",
+  "/images/CASTELLO2.webp",
+  "/images/ABU_AMIR_VILLA1.webp",
+  "/images/RESIDENTAL1.webp",
+  "/images/Sweet_shop_Abha1.webp",
+];
 
 export default function Hero() {
   const [index, setIndex] = useState(0);
@@ -12,15 +20,15 @@ export default function Hero() {
   useEffect(() => {
     const interval = setInterval(() => {
       setIndex((prev) => (prev + 1) % images.length);
-    }, 4000); // change every 4s
+    }, 5000); // change every 5s
 
     return () => clearInterval(interval);
   }, []);
 
   return (
-    <section className="relative min-h-screen flex flex-col justify-end overflow-hidden">
+    <section className="relative min-h-screen flex flex-col justify-center overflow-hidden">
       {/* fallback background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-wood-800 via-wood-700 to-wood-900 z-0" />
+      <div className="absolute inset-0 bg-linear-to-br from-wood-800 via-wood-700 to-wood-900 z-0" />
 
       {/* slideshow */}
       <div className="absolute inset-0 z-10">
@@ -38,7 +46,7 @@ export default function Hero() {
 
       {/* overlays */}
       <div className="absolute inset-0 z-20">
-        <div className="absolute inset-0 bg-gradient-to-t from-wood-950/90 via-wood-900/50 to-wood-800/20" />
+        <div className="absolute inset-0 backdrop-blur-xs bg-linear-to-t from-wood-950/90 via-wood-900/50 to-wood-800/20" />
       </div>
 
       {/* content */}
@@ -46,7 +54,7 @@ export default function Hero() {
         <div className="flex items-center gap-2 mb-6 sm:mb-8">
           <MapPin size={14} className="text-sand-300" />
           <span className="text-[10px] sm:text-xs font-mono tracking-[0.2em] text-sand-300 uppercase">
-            Pakistan · Saudi Arabia · International
+            Makkah - Saudi Arabia · Pakistan · International
           </span>
         </div>
 

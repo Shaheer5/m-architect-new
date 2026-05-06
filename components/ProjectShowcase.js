@@ -17,7 +17,7 @@ function ProjectLink({ p, side }) {
       }`}
     >
       {/* Thumbnail */}
-      <div className="relative shrink-0 w-14 h-14 rounded-xl overflow-hidden bg-wood-100">
+      <div className="relative shrink-0 w-24 h-24 rounded-xl overflow-hidden bg-wood-100">
         <img
           src={p.coverImg}
           alt={p.title}
@@ -32,13 +32,13 @@ function ProjectLink({ p, side }) {
 
       {/* Text */}
       <div className="flex-1 min-w-0">
-        <div className="font-display text-base text-wood-900 font-light leading-snug truncate group-hover:text-wood-700 transition-colors">
+        <div className="font-display text-lg text-wood-900 font-bold leading-snug truncate group-hover:text-wood-700 transition-colors">
           {p.title}
         </div>
         <div className="flex items-center gap-2 mt-0.5">
-          <span className="text-[11px] font-mono text-wood-400 truncate">{p.type}</span>
+          <span className="text-[14px] font-mono text-wood-400 truncate">{p.type}</span>
           <span className="text-wood-300 text-xs">·</span>
-          <span className="text-[11px] font-mono text-wood-400 shrink-0">{p.year}</span>
+          <span className="text-[14px] font-mono text-wood-400 shrink-0">{p.year}</span>
         </div>
       </div>
 
@@ -53,7 +53,7 @@ function ProjectLink({ p, side }) {
 
 export default function ProjectShowcase() {
   return (
-    <section id="project-showcase" className="bg-parchment py-20 lg:py-36">
+    <section id="project-showcase" className="bg-parchment py-16 lg:py-36">
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
         {/* TOP LABEL */}
         <p className="reveal text-xs font-mono tracking-[0.25em] text-wood-500 uppercase mb-12">Project Showcase</p>
