@@ -13,7 +13,7 @@ function ProjectLink({ p, side }) {
     <Link
       href={`/projects/${p.slug}`}
       className={`group flex items-center gap-4 py-4 border-b transition-colors duration-200 ${
-        side === "design" ? "border-wood-200 hover:border-wood-400" : "border-wood-200 hover:border-wood-400"
+        side === "design" ? "border-wood-200 hover:border-wood-500" : "border-wood-200 hover:border-wood-500"
       }`}
     >
       {/* Thumbnail */}
@@ -36,9 +36,9 @@ function ProjectLink({ p, side }) {
           {p.title}
         </div>
         <div className="flex items-center gap-2 mt-0.5">
-          <span className="text-[14px] font-mono text-wood-400 truncate">{p.type}</span>
+          <span className="text-[14px] font-mono text-wood-500 truncate">{p.type}</span>
           <span className="text-wood-300 text-xs">·</span>
-          <span className="text-[14px] font-mono text-wood-400 shrink-0">{p.year}</span>
+          <span className="text-[14px] font-mono text-wood-500 shrink-0">{p.year}</span>
         </div>
       </div>
 
@@ -53,10 +53,10 @@ function ProjectLink({ p, side }) {
 
 export default function ProjectShowcase() {
   return (
-    <section id="project-showcase" className="bg-parchment py-16 lg:py-36">
+    <section id="project-showcase" className="bg-wood-100 py-16 lg:py-36">
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
         {/* TOP LABEL */}
-        <p className="reveal text-xs font-mono tracking-[0.25em] text-wood-500 uppercase mb-12">Project Showcase</p>
+        <p className="reveal text-xs font-bold font-mono tracking-[0.25em] text-wood-600 uppercase mb-12">Project Showcase</p>
 
         {/* TWO-COLUMN LAYOUT */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-0 lg:divide-x lg:divide-wood-200">
@@ -71,7 +71,7 @@ export default function ProjectShowcase() {
                 Design Projects
               </h2>
             </div>
-            <p className="reveal reveal-delay-1 text-xs font-mono text-wood-400 tracking-wider mb-8 pl-12">
+            <p className="reveal reveal-delay-1 text-xs font-mono text-wood-500 tracking-wider mb-8 pl-12">
               Architectural · Interior · Visualization
             </p>
 
@@ -83,34 +83,20 @@ export default function ProjectShowcase() {
                 </div>
               ))}
             </div>
-
-            {/* View all CTA */}
-            <div className="reveal mt-8">
-              <a
-                href="#portfolio"
-                className="inline-flex items-center gap-2 text-sm font-medium text-forest-700 hover:text-forest-900 transition-colors group"
-              >
-                View all design projects
-                <ArrowUpRight
-                  size={15}
-                  className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"
-                />
-              </a>
-            </div>
           </div>
 
           {/* ── RIGHT: CONSTRUCTION PROJECTS ── */}
           <div className="lg:pl-16 pt-16 lg:pt-0 border-t border-wood-200 lg:border-t-0">
             {/* Column heading */}
             <div className="flex items-center gap-3 mb-2">
-              <div className="w-9 h-9 rounded-xl bg-wood-100 flex items-center justify-center">
+              <div className="w-9 h-9 rounded-xl bg-wood-50 flex items-center justify-center">
                 <HardHat size={16} className="text-wood-700" />
               </div>
               <h2 className="reveal font-display text-3xl sm:text-4xl font-light text-wood-900 leading-tight">
                 Construction Projects
               </h2>
             </div>
-            <p className="reveal reveal-delay-1 text-xs font-mono text-wood-400 tracking-wider mb-8 pl-12">
+            <p className="reveal reveal-delay-1 text-xs font-mono text-wood-500 tracking-wider mb-8 pl-12">
               Turnkey · Renovation · MEP · Fit-Out
             </p>
 
@@ -121,20 +107,6 @@ export default function ProjectShowcase() {
                   <ProjectLink p={p} side="construction" />
                 </div>
               ))}
-            </div>
-
-            {/* View all CTA */}
-            <div className="reveal mt-8">
-              <a
-                href="#portfolio"
-                className="inline-flex items-center gap-2 text-sm font-medium text-wood-700 hover:text-wood-900 transition-colors group"
-              >
-                View all construction projects
-                <ArrowUpRight
-                  size={15}
-                  className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"
-                />
-              </a>
             </div>
           </div>
         </div>

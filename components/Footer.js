@@ -1,20 +1,21 @@
 import { FaInstagram, FaLinkedin, FaFacebook } from "react-icons/fa";
 
 const navLinks = [
-  { label: "About", href: "#why-us" },
-  { label: "Services", href: "#services" },
-  { label: "Process", href: "#process" },
-  { label: "Portfolio", href: "#portfolio" },
-  { label: "Contact", href: "#contact" },
+  { label: "About", href: "/about" },
+  { label: "Services", href: "/services" },
+  { label: "Process", href: "/process" },
+  { label: "Portfolio", href: "/portfolio" },
+  { label: "Contact", href: "/contact" },
 ];
 
 const services = [
-  "Architectural Design",
-  "Interior Design",
-  "Design & Build",
-  "3D Visualization",
+  "Pre-Construction",
+  "Architectural & Design",
+  "Construction",
+  "Finishing Works",
+  "MEP Services",
+  "Renovation & Remodeling",
   "Project Management",
-  "Renovation",
 ];
 
 const socials = [

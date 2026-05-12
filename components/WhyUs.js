@@ -24,7 +24,9 @@ export default function WhyUs() {
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
         {/* Header */}
         <div className="text-center mb-14 lg:mb-20">
-          <p className="reveal text-xs font-mono tracking-[0.25em] text-wood-500 uppercase mb-4">Why M-Architect</p>
+          <p className="reveal text-xs font-bold font-mono tracking-[0.25em] text-wood-500 uppercase mb-4">
+            Why M-Architect
+          </p>
 
           <h2 className="reveal reveal-delay-1 font-display text-3xl sm:text-5xl lg:text-6xl font-light text-wood-900 leading-tight">
             One team. One vision. <span className="italic">Zero gaps.</span>

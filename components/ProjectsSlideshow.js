@@ -53,12 +53,14 @@ export default function ProjectsSlideshow() {
   };
 
   return (
-    <section id="portfolio" className="bg-parchment py-20 lg:py-36 overflow-hidden">
+    <section id="portfolio" className="bg-cream py-20 lg:py-36 overflow-hidden">
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
         {/* ── HEADER ── */}
         <div className="mb-12 lg:mb-14 flex flex-col lg:flex-row lg:items-end justify-between gap-6">
           <div>
-            <p className="reveal text-xs font-mono tracking-[0.25em] text-wood-500 uppercase mb-4">Our Work</p>
+            <p className="reveal text-xs font-bold font-mono tracking-[0.25em] text-wood-500 uppercase mb-4">
+              Our Work
+            </p>
             <h2 className="reveal reveal-delay-1 font-display text-3xl sm:text-5xl lg:text-6xl font-light text-wood-900 leading-tight">
               Projects that <span className="italic">speak</span>
               <br />
@@ -237,6 +239,10 @@ export default function ProjectsSlideshow() {
         <p className="mt-6 text-center text-xs text-wood-400 font-mono">
           Selected architectural &amp; interior projects
         </p>
+        <Link href="/projects" className="flex gap-1 mt-6 text-center text-xs font-bold text-wood-600 font-mono">
+          <span className="underline">View All Projects</span>
+          <ExternalLink size={14} className="text-wood-600" />
+        </Link>
       </div>
     </section>
   );
