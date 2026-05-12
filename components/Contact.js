@@ -66,7 +66,7 @@ export default function Contact() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24">
           {/* ── LEFT ── */}
           <div>
-            <p className="reveal text-xs font-mono tracking-[0.25em] text-wood-500 uppercase mb-5 sm:mb-6">
+            <p className="reveal text-xs font-bold font-mono tracking-[0.25em] text-wood-500 uppercase mb-5 sm:mb-6">
               Get In Touch
             </p>
             <h2 className="reveal reveal-delay-1 font-display text-3xl sm:text-4xl lg:text-6xl font-light text-wood-900 leading-tight mb-6 sm:mb-8">

@@ -22,7 +22,7 @@ export default function OngoingProjects() {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-forest-400 opacity-75" />
                 <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-forest-500" />
               </span>
-              <p className="text-xs font-mono tracking-[0.25em] text-wood-500 uppercase">Live Updates</p>
+              <p className="text-xs font-bold font-mono tracking-[0.25em] text-wood-500 uppercase">Live Updates</p>
             </div>
             <h2 className="reveal font-display text-3xl sm:text-5xl lg:text-6xl font-light text-wood-900 leading-tight">
               Currently <span className="italic text-wood-500">in progress.</span>

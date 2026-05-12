@@ -17,19 +17,21 @@ export default function About() {
     <section id="about" className="bg-parchment py-20 lg:py-36 overflow-hidden">
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
         {/* ── ROW 1 ── */}
-        <div className="flex flex-col sm:flex-row sm:items-start gap-6 sm:gap-16 mb-16 lg:mb-24">
+        <div className="flex flex-col sm:flex-row sm:items-start gap-6 sm:gap-16 mb-12 lg:mb-16">
           <div className="shrink-0">
-            <p className="reveal text-xs font-mono tracking-[0.25em] text-wood-500 uppercase">Company Overview</p>
+            <p className="reveal text-xs font-bold font-mono tracking-[0.25em] text-wood-500 uppercase">
+              Company Overview
+            </p>
           </div>
 
-          <h2 className="reveal reveal-delay-1 mt-10 font-display text-3xl sm:text-4xl lg:text-5xl font-light text-wood-900 leading-tight max-w-3xl">
+          <h2 className="reveal reveal-delay-1 mt-14 font-display text-3xl sm:text-4xl lg:text-5xl font-light text-wood-900 leading-tight max-w-3xl">
             A single responsible entity — from <span className="italic text-wood-500">first sketch</span> to{" "}
             <span className="italic text-wood-500">final handover.</span>
           </h2>
         </div>
 
         {/* ── OVERVIEW (CENTERED REBALANCE AFTER IMAGE REMOVAL) ── */}
-        <div className="max-w-4xl mx-auto mb-16 lg:mb-28">
+        <div className="max-w-4xl mx-auto mb-12 lg:mb-14 lg:text-center">
           <p className="reveal reveal-delay-1 text-wood-700 text-lg sm:text-xl leading-relaxed mb-6">
             M-Architect (Private) Limited is a Pakistan-based Design &amp; Build Company established in{" "}
             <span className="font-semibold text-wood-900">2019</span>, delivering integrated architectural, interior,
@@ -44,7 +46,7 @@ export default function About() {
           </p>
 
           {/* Est. badge */}
-          <div className="reveal reveal-delay-3 mt-10 inline-flex items-center gap-5 bg-parchment rounded-2xl px-6 py-4 border border-wood-200">
+          <div className="reveal reveal-delay-3 mt-10 inline-flex items-center gap-5 bg-parchment rounded-2xl px-2 lg:px-6 py-4 border border-wood-200">
             <div>
               <div className="font-display text-4xl text-wood-800 font-light leading-none">2019</div>
               <div className="text-[10px] font-mono text-wood-400 tracking-[0.25em] uppercase mt-1">Established</div>
@@ -63,9 +65,9 @@ export default function About() {
         </div>
 
         {/* ── DIVIDER ── */}
-        <div className="reveal flex items-center gap-6 mb-16 lg:mb-20">
+        <div className="reveal flex items-center gap-6 mb-12 lg:mb-14">
           <div className="h-px flex-1 bg-wood-200" />
-          <p className="text-xs font-mono tracking-[0.25em] text-wood-400 uppercase shrink-0">Our Philosophy</p>
+          <p className="text-sm font-mono tracking-[0.25em] text-wood-400 uppercase shrink-0">Our Philosophy</p>
           <div className="h-px flex-1 bg-wood-200" />
         </div>
 
@@ -81,22 +83,21 @@ export default function About() {
           </p>
 
           {/* Beliefs */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+          <div className="flex flex-wrap justify-center gap-4 lg:grid lg:grid-cols-5">
             {beliefs.map((b, i) => {
               const Icon = b.icon;
 
               return (
                 <div
                   key={b.label}
-                  className={`reveal ${delayClasses[i]} group flex flex-col items-center text-center gap-3
+                  className={`reveal ${delayClasses[i]}
+        w-[calc(50%-0.5rem)] lg:w-auto
+        group flex flex-col items-center text-center gap-3
         px-5 py-6 rounded-xl transition-colors duration-200
         bg-cream hover:bg-wood-800 border border-transparent hover:border-wood-800`}
                 >
                   <div className="w-11 h-11 rounded-lg flex items-center justify-center bg-wood-100 hover:bg-wood-700 transition-colors duration-200">
-                    <Icon
-                      size={18}
-                      className="text-wood-600 transition-colors duration-200"
-                    />
+                    <Icon size={18} className="text-wood-600 transition-colors duration-200" />
                   </div>
 
                   <span className="text-sm font-medium text-wood-800 group-hover:text-cream transition-colors duration-200">

@@ -50,27 +50,20 @@ export default function Hero() {
       </div>
 
       {/* content */}
-      <div className="relative z-30 max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 pb-16 sm:pb-20 pt-28 sm:pt-32 lg:pt-40">
-        <div className="flex items-center gap-2 mb-6 sm:mb-8">
-          <MapPin size={14} className="text-sand-300" />
-          <span className="text-[10px] sm:text-xs font-mono tracking-[0.2em] text-sand-300 uppercase">
-            Makkah - Saudi Arabia · Pakistan · International
-          </span>
-        </div>
-
-        <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-8xl text-cream font-light leading-[1.05] max-w-4xl mb-5 sm:mb-6">
+      <div className="relative z-30 max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 pb-18 sm:pb-20 pt-28 sm:pt-32 lg:pt-40">
+        <h1 className="font-display text-5xl md:text-6xl lg:text-8xl text-cream font-light leading-[1.05] max-w-4xl mb-5 sm:mb-6">
           Developing <span className="italic text-sand-300">Spaces</span>
           <br />
           That <span className="italic text-sand-300">Endure.</span>
         </h1>
 
-        <p className="text-sand-200 text-sm sm:text-base lg:text-lg max-w-xl mb-8 sm:mb-10 lg:mb-12 leading-relaxed">
+        <p className="text-sand-200 text-sm sm:text-base lg:text-lg max-w-xl mb-8  leading-relaxed">
           M-Architect Pvt. Ltd — End-to-end architectural, interior, and construction solutions.
         </p>
 
-        <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
+        <div className="flex flex-row gap-3 sm:gap-4">
           <a
-            href="#services"
+            href="/services"
             className="px-6 sm:px-7 py-3 sm:py-3.5 bg-wood-500 text-cream rounded-full text-sm sm:text-base text-center"
           >
             Explore Services
@@ -82,6 +75,13 @@ export default function Hero() {
           >
             Start a Project
           </a>
+        </div>
+
+        <div className="flex items-center gap-2 mt-6 sm:mt-8">
+          <MapPin size={14} className="text-sand-300" />
+          <span className="text-[10px] sm:text-xs font-mono tracking-[0.2em] text-sand-300 uppercase">
+            Makkah - Saudi Arabia · Pakistan · International
+          </span>
         </div>
       </div>
 
