@@ -5,6 +5,7 @@ import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
 import About from "@/components/Overview";
+import OurTeam from "@/components/OurTeam";
 
 export default function Home() {
   return (
@@ -12,8 +13,9 @@ export default function Home() {
       <ScrollReveal />
       <Navbar />
       <main>
-        <WhyUs />
         <About />
+        <OurTeam />
+        <WhyUs />
         <Contact />
       </main>
       <Footer />
