@@ -29,7 +29,7 @@ export default function OngoingProjects() {
             </h2>
           </div>
           <p className="reveal reveal-delay-1 text-wood-500 text-sm leading-relaxed max-w-xs sm:text-right">
-            {ongoing.length} active projects across Pakistan &amp; Makkah - Saudi Arabia.
+            {ongoing.length} active projects across Pakistan &amp; Saudi Arabia.
           </p>
         </div>
 

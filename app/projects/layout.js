@@ -2,7 +2,7 @@ export const metadata = {
   title: "Projects - M-Architect Pvt. Ltd",
   description:
     "Pakistan-based Design & Build consultancy delivering integrated architectural, interior, and construction solutions. Established 2019.",
-  keywords: "architecture, interior design, design build, Pakistan, Makkah - Saudi Arabia, construction",
+  keywords: "architecture, interior design, design build, Pakistan, Saudi Arabia, construction",
 };
 
 export default function RootLayout({ children }) {

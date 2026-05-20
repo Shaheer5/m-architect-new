@@ -80,7 +80,7 @@ export default function Hero() {
         <div className="flex items-center gap-2 mt-6 sm:mt-8">
           <MapPin size={14} className="text-sand-300" />
           <span className="text-[10px] sm:text-xs font-mono tracking-[0.2em] text-sand-300 uppercase">
-            Makkah - Saudi Arabia · Pakistan · International
+            Saudi Arabia · Pakistan · International
           </span>
         </div>
       </div>

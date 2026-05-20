@@ -194,7 +194,7 @@ export default function ProjectPageClient({ project, prev, next }) {
                 <div className="h-px bg-wood-200 mb-4" />
                 <div className="grid grid-cols-2 gap-4 text-sm">
                   <div>
-                    <div className="text-[10px] font-mono text-wood-400 tracking-wider mb-1 uppercase">Role</div>
+                    <div className="text-[10px] font-mono text-wood-400 tracking-wider mb-1 uppercase">Client Role</div>
                     <div className="text-wood-700">{project.clientRole}</div>
                   </div>
                   <div>
@@ -215,7 +215,7 @@ export default function ProjectPageClient({ project, prev, next }) {
             </div>
 
             {/* RIGHT COLUMN: Cover image */}
-            <div className="relative rounded-2xl overflow-hidden h-[340px] sm:h-[460px] lg:h-auto lg:min-h-[560px]">
+            <div className="relative rounded-2xl overflow-hidden h-85 sm:h-115 lg:h-auto lg:min-h-140">
               <div className="w-full h-full" style={{ background: "linear-gradient(135deg,#2c1a12,#8f5a34)" }}>
                 <img
                   src={project.coverImg}
@@ -258,7 +258,7 @@ export default function ProjectPageClient({ project, prev, next }) {
 
               {/* Seamless grid — gap-0, rounded only on corners of the whole block */}
               <div
-                className={`grid gap-px bg-wood-200 rounded-2xl overflow-hidden ${
+                className={`grid gap-px rounded-2xl overflow-hidden ${
                   project.images.length === 2
                     ? "grid-cols-1 sm:grid-cols-2"
                     : project.images.length === 3
@@ -304,7 +304,7 @@ export default function ProjectPageClient({ project, prev, next }) {
                     <div
                       className="absolute bottom-0 inset-x-0 p-3 z-10
                                  opacity-0 group-hover:opacity-100 transition-opacity duration-300
-                                 bg-gradient-to-t from-wood-950/80 to-transparent"
+                                 bg-linear-to-t from-wood-950/80 to-transparent"
                     >
                       <div className="text-xs text-right text-cream font-light">
                         {img.label?.split("—")[1]?.trim() || img.label}
