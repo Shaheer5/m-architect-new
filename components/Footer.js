@@ -58,7 +58,7 @@ export default function Footer() {
             </p>
 
             {/* SOCIALS */}
-            <div className="flex gap-3 sm:gap-4">
+            {/* <div className="flex gap-3 sm:gap-4">
               {socials.map((s, i) => {
                 const Icon = s.icon;
                 return (
@@ -71,7 +71,7 @@ export default function Footer() {
                   </a>
                 );
               })}
-            </div>
+            </div> */}
           </div>
 
           {/* NAVIGATION */}
@@ -119,13 +119,17 @@ export default function Footer() {
               </div>
 
               <div>
-                <div className="text-wood-600 text-xs mb-1">Phone</div>
-                +966 50 569 6040
+                <div className="text-wood-600 text-xs mb-1">Saudi Arabia:</div>
+                00966 50 569 6040
+              </div>
+              <div>
+                <div className="text-wood-600 text-xs mb-1">Pakistan:</div>
+                0092 335 1480 129
               </div>
 
               <div>
                 <div className="text-wood-600 text-xs mb-1">Location</div>
-                Makkah - Saudi Arabia · Pakistan · International
+                Saudi Arabia · Pakistan · International
               </div>
             </div>
           </div>

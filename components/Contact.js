@@ -4,9 +4,10 @@ import { Mail, Phone, MapPin, Globe, Upload, X, ImageIcon } from "lucide-react";
 import { useState, useRef, useCallback } from "react";
 
 const info = [
-  { icon: MapPin, label: "Location", value: "Makkah - Saudi Arabia · Pakistan · International" },
+  { icon: MapPin, label: "Location", value: "Saudi Arabia · Pakistan · International" },
   { icon: Mail, label: "Email", value: "info@m-architectpvt.com" },
-  { icon: Phone, label: "Phone", value: "+966 50 569 6040" },
+  { icon: Phone, label: "Saudi Arabia:", value: "00966 50 569 6040" },
+  { icon: Phone, label: "Pakistan:", value: "0092 335 1480 129" },
   { icon: Globe, label: "Website", value: "www.m-architectpvt.com" },
 ];
 
@@ -82,11 +83,7 @@ export default function Contact() {
             <div className="flex flex-col gap-5 sm:gap-6">
               <a href="#" className="flex items-center gap-3 group mb-2">
                 {/* Logo */}
-                <img
-                  src="/images/Marchitect-logo.webp"
-                  alt="M-Architect Logo"
-                  className="w-10 h-10 object-contain"
-                />
+                <img src="/images/Marchitect-logo.webp" alt="M-Architect Logo" className="w-10 h-10 object-contain" />
 
                 {/* Text */}
                 <div className="flex flex-col leading-none">
@@ -166,9 +163,7 @@ export default function Contact() {
                   {/* Phone + Service */}
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
                     <div>
-                      <label className="text-xs font-mono text-wood-400 tracking-wider mb-2 block">
-                        Phone / WhatsApp
-                      </label>
+                      <label className="text-xs font-mono text-wood-400 tracking-wider mb-2 block">Phone</label>
                       <input
                         name="phone"
                         type="tel"

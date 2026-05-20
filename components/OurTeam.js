@@ -1,62 +1,24 @@
 "use client";
 
+import { leadership, team } from "@/lib/projects";
 import { useEffect, useRef } from "react";
-
-/* ─── DATA ─── */
-const leadership = [
-  {
-    id: "L01",
-    name: "Muhammad Asif",
-    designation: "Founder & Director",
-    image: null, // replace with actual image path e.g. "/images/team/asif.webp"
-    initials: "MA",
-    message:
-      "M-Architect was built on a single conviction — that every client deserves a space that truly belongs to them. Since 2019, we have approached every project not as a commission, but as a responsibility. Our measure of success is not the award on the wall, but the life lived inside the space we delivered.",
-  },
-  {
-    id: "L02",
-    name: "Muhammad Usman",
-    designation: "CEO",
-    image: null,
-    initials: "MU",
-    message:
-      "Running a design-build firm means being accountable at every stage — from the first sketch to the final handover. I believe in the power of integrated delivery: when architects, engineers, and builders work as one team under one roof, the result is not just a better building — it is a better experience for everyone.",
-  },
-  {
-    id: "L02",
-    name: "Muhammad Usman",
-    designation: "Co-Founder",
-    image: null,
-    initials: "MU",
-    message:
-      "Running a design-build firm means being accountable at every stage — from the first sketch to the final handover. I believe in the power of integrated delivery: when architects, engineers, and builders work as one team under one roof, the result is not just a better building — it is a better experience for everyone.",
-  },
-];
-
-const team = [
-  { id: "T01", name: "Bilal Ahmed", designation: "Project Manager", initials: "BA" },
-  { id: "T02", name: "Sara Malik", designation: "Senior Architect", initials: "SM" },
-  { id: "T03", name: "Hamza Qureshi", designation: "Architect", initials: "HQ" },
-  { id: "T04", name: "Zainab Farooq", designation: "Interior Architect", initials: "ZF" },
-  { id: "T05", name: "Umar Tariq", designation: "Site Architect", initials: "UT" },
-  { id: "T06", name: "Ayesha Nawaz", designation: "Project Manager", initials: "AN" },
-];
 
 /* ─── Avatar ─── */
 function Avatar({ person, size = "md" }) {
   const sizes = {
-    md: "w-16 h-16 text-lg",
-    lg: "w-20 h-20 text-2xl",
+    md: "w-12 h-12 sm:w-16 sm:h-16 lg:w-20 lg:h-20 text-sm sm:text-base",
+    lg: "w-24 h-24 sm:w-32 sm:h-32 lg:w-40 lg:h-40 text-lg sm:text-xl lg:text-2xl",
   };
 
   if (person.image) {
-    return <img src={person.image} alt={person.name} className={`${sizes[size]} rounded-full object-cover`} />;
+    return <img src={person.image} alt={person.name} className={`${sizes[size]} rounded-full object-cover shrink-0`} />;
   }
 
   return (
     <div
       className={`
-        ${sizes[size]} rounded-full
+        ${sizes[size]}
+        rounded-full
         bg-wood-800 border border-wood-700
         flex items-center justify-center
         font-mono font-semibold tracking-wider text-sand-300
@@ -72,40 +34,47 @@ function Avatar({ person, size = "md" }) {
 function LeaderCard({ person, index }) {
   return (
     <div className="animate-on-scroll group relative" style={{ "--delay": `${index * 120}ms` }}>
-      {/* Ghost number — editorial detail */}
+      {/* Ghost number */}
       <div
         aria-hidden
-        className="absolute -top-8 right-0 font-display text-[7rem] leading-none text-wood-900 font-bold select-none pointer-events-none transition-colors duration-500 group-hover:text-wood-800"
+        className="absolute -top-6 sm:-top-8 right-0 font-display text-[4rem] sm:text-[6rem] lg:text-[7rem] leading-none text-wood-900 font-bold select-none pointer-events-none transition-colors duration-500 group-hover:text-wood-800"
       >
         {String(index + 1).padStart(2, "0")}
       </div>
 
-      <div className="relative rounded-2xl bg-wood-900 border border-wood-800 p-8 overflow-hidden">
-        {/* Subtle corner accent */}
-        <div className="absolute top-0 right-0 w-24 h-24 rounded-bl-[4rem] bg-wood-800/50" />
+      <div className="relative rounded-2xl bg-wood-900 border border-wood-800 p-4 sm:p-6 lg:p-8 overflow-hidden">
+        <div className="absolute top-0 right-0 w-16 sm:w-20 lg:w-24 h-16 sm:h-20 lg:h-24 rounded-bl-[3rem] sm:rounded-bl-[4rem] bg-wood-800/50" />
 
         {/* Top row */}
-        <div className="flex items-start gap-5 mb-7 relative z-10">
+        <div className="flex items-start gap-4 sm:gap-5 mb-5 sm:mb-7 relative z-10">
           <Avatar person={person} size="lg" />
-          <div className="pt-1">
-            <p className="font-mono text-[9px] tracking-[0.25em] text-wood-500 uppercase mb-2">{person.id}</p>
-            <h3 className="font-display text-xl text-cream font-light leading-tight mb-1">{person.name}</h3>
-            <span className="inline-block font-mono text-[10px] tracking-widest text-sand-400 uppercase">
+
+          <div className="pt-1 min-w-0">
+            <p className="font-mono text-[10px] sm:text-sm tracking-[0.2em] sm:tracking-[0.25em] text-wood-500 uppercase mb-1 sm:mb-2">
+              {person.id}
+            </p>
+
+            <h3 className="font-display text-xl sm:text-2xl lg:text-3xl text-cream leading-tight mb-1 truncate">
+              {person.name}
+            </h3>
+
+            <span className="inline-block font-mono text-[10px] sm:text-sm lg:text-md tracking-widest text-sand-400 uppercase">
               {person.designation}
             </span>
           </div>
         </div>
 
-        {/* Divider */}
-        <div className="w-full h-px bg-wood-800 mb-7" />
+        <div className="w-full h-px bg-wood-800 mb-5 sm:mb-7" />
 
-        {/* Message */}
         <blockquote className="relative z-10">
-          {/* Opening quote mark */}
-          <span aria-hidden className="block font-display text-5xl text-wood-700 leading-none mb-2 select-none">
+          <span
+            aria-hidden
+            className="block font-display text-3xl sm:text-4xl lg:text-5xl text-wood-700 leading-none select-none"
+          >
             "
           </span>
-          <p className="text-wood-300 text-sm lg:text-base leading-relaxed">{person.message}</p>
+
+          <p className="text-wood-300 text-sm sm:text-base leading-relaxed">{person.message}</p>
         </blockquote>
       </div>
     </div>
@@ -116,18 +85,22 @@ function LeaderCard({ person, index }) {
 function TeamMember({ person, index }) {
   return (
     <div
-      className="animate-on-scroll group flex items-center gap-4 py-4 border-b border-wood-900 last:border-none"
+      className="animate-on-scroll group flex items-center gap-3 sm:gap-4 py-3 sm:py-4 border-b border-wood-900 last:border-none"
       style={{ "--delay": `${index * 60}ms` }}
     >
       <Avatar person={person} size="md" />
 
       <div className="flex-1 min-w-0">
-        <h4 className="font-display text-base text-cream font-light truncate">{person.name}</h4>
-        <span className="font-mono text-[9px] tracking-[0.2em] text-wood-500 uppercase">{person.designation}</span>
+        <h4 className="font-display text-sm sm:text-lg lg:text-2xl text-cream truncate">{person.name}</h4>
+
+        <span className="font-mono text-[9px] sm:text-xs lg:text-sm tracking-[0.2em] text-wood-500 uppercase">
+          {person.designation}
+        </span>
       </div>
 
-      {/* ID tag */}
-      <span className="font-mono text-[9px] text-wood-700 tracking-widest shrink-0">{person.id}</span>
+      <span className="font-mono text-[9px] sm:text-sm lg:text-lg text-wood-700 tracking-widest shrink-0">
+        {person.id}
+      </span>
     </div>
   );
 }
@@ -195,7 +168,7 @@ export default function OurTeam() {
         </div>
 
         {/* ── TEAM GRID ── */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-12 lg:gap-x-20">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-12 lg:gap-x-20">
           {team.map((person, i) => (
             <TeamMember key={person.id} person={person} index={i} />
           ))}
