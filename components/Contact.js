@@ -6,7 +6,7 @@ import { useState, useRef, useCallback } from "react";
 const info = [
   { icon: MapPin, label: "Location", value: "Saudi Arabia · Pakistan · International" },
   { icon: Mail, label: "Email", value: "info@m-architectpvt.com" },
-  { icon: Phone, label: "Saudi Arabia:", value: "00966 50 569 6040" },
+  { icon: Phone, label: "Saudi Arabia:", value: "00966 51 072 3038" },
   { icon: Phone, label: "Pakistan:", value: "0092 335 1480 129" },
   { icon: Globe, label: "Website", value: "www.m-architectpvt.com" },
 ];

@@ -5,7 +5,7 @@ import { ArrowDown, MapPin } from "lucide-react";
 
 const images = [
   "/images/Abu_Ali_Madhmi.webp",
-  "/images/Barnei_Cafe_Naseem_Jeddah.webp",
+  "/images/projects/Barnei_Cafe_Naseem_Jeddah.webp",
   "/images/CASTELLO1.webp",
   "/images/CASTELLO2.webp",
   "/images/ABU_AMIR_VILLA1.webp",

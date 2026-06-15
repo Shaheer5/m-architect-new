@@ -1,4 +1,4 @@
-import { FaInstagram, FaLinkedin, FaFacebook } from "react-icons/fa";
+import { FaInstagram, FaLinkedin, FaFacebook, FaWhatsapp, FaBehance, FaPinterest } from "react-icons/fa";
 
 const navLinks = [
   { label: "About", href: "/about" },
@@ -19,9 +19,12 @@ const services = [
 ];
 
 const socials = [
-  { icon: FaInstagram, link: "#" },
-  { icon: FaLinkedin, link: "#" },
-  { icon: FaFacebook, link: "#" },
+  { icon: FaInstagram, link: "https://www.instagram.com/m.architectspvt?igsh=a295c3htMXl2ZHhz" },
+  // { icon: FaLinkedin, link: "#" },
+  { icon: FaBehance, link: "https://www.behance.net/marchitectspvt" },
+  { icon: FaWhatsapp, link: "https://wa.me/message/PIDLWQHMSY2PE1" },
+  { icon: FaFacebook, link: "https://www.facebook.com/share/1EoqDfcziQ/" },
+  { icon: FaPinterest, link: "https://pin.it/5qZmO3c1X" },
 ];
 
 export default function Footer() {
@@ -58,20 +61,21 @@ export default function Footer() {
             </p>
 
             {/* SOCIALS */}
-            {/* <div className="flex gap-3 sm:gap-4">
+            <div className="flex gap-3 sm:gap-4">
               {socials.map((s, i) => {
                 const Icon = s.icon;
                 return (
                   <a
                     key={i}
                     href={s.link}
+                    target="_blank"
                     className="w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-wood-700 flex items-center justify-center hover:bg-wood-700 hover:border-wood-500 transition-colors"
                   >
                     <Icon size={16} className="text-wood-400" />
                   </a>
                 );
               })}
-            </div> */}
+            </div>
           </div>
 
           {/* NAVIGATION */}
@@ -120,7 +124,7 @@ export default function Footer() {
 
               <div>
                 <div className="text-wood-600 text-xs mb-1">Saudi Arabia:</div>
-                00966 50 569 6040
+                00966 51 072 3038
               </div>
               <div>
                 <div className="text-wood-600 text-xs mb-1">Pakistan:</div>
