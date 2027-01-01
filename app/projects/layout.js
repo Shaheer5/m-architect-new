@@ -1,14 +1,10 @@
 export const metadata = {
   title: "Projects - M-Architect Pvt. Ltd",
   description:
-    "Pakistan-based Design & Build consultancy delivering integrated architectural, interior, and construction solutions. Established 2019.",
+    "Pakistan-based Design & Build construction company delivering integrated architectural, interior, and construction solutions. Established 2019.",
   keywords: "architecture, interior design, design build, Pakistan, Saudi Arabia, construction",
 };
 
-export default function RootLayout({ children }) {
-  return (
-    <html lang="en">
-      <body className="bg-cream text-wood-950 font-body antialiased">{children}</body>
-    </html>
-  );
+export default function ProjectsLayout({ children }) {
+  return children;
 }
