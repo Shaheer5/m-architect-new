@@ -57,7 +57,7 @@ export default function Footer() {
             </div>
 
             <p className="text-wood-400 text-sm leading-relaxed mb-6 sm:mb-8 max-w-xs">
-              Design &amp; Build Consultants. Pakistan &amp; International. Est. 2019.
+              Design &amp; Build Construct. Pakistan &amp; International. Est. 2019.
             </p>
 
             {/* SOCIALS */}
@@ -124,7 +124,7 @@ export default function Footer() {
 
               <div>
                 <div className="text-wood-600 text-xs mb-1">Saudi Arabia:</div>
-                00966 51 072 3038
+                00966 51 135 9724
               </div>
               <div>
                 <div className="text-wood-600 text-xs mb-1">Pakistan:</div>

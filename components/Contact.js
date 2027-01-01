@@ -2,11 +2,12 @@
 
 import { Mail, Phone, MapPin, Globe, Upload, X, ImageIcon } from "lucide-react";
 import { useState, useRef, useCallback } from "react";
+import { sendEnquiry } from "@/lib/sendEnquiry";
 
 const info = [
   { icon: MapPin, label: "Location", value: "Saudi Arabia · Pakistan · International" },
   { icon: Mail, label: "Email", value: "info@m-architectpvt.com" },
-  { icon: Phone, label: "Saudi Arabia:", value: "00966 51 072 3038" },
+  { icon: Phone, label: "Saudi Arabia:", value: "00966 51 135 9724" },
   { icon: Phone, label: "Pakistan:", value: "0092 335 1480 129" },
   { icon: Globe, label: "Website", value: "www.m-architectpvt.com" },
 ];
@@ -16,6 +17,7 @@ export default function Contact() {
   const [dragging, setDragging] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [error, setError] = useState("");
   const inputRef = useRef(null);
 
   const addFiles = useCallback((incoming) => {
@@ -46,16 +48,15 @@ export default function Contact() {
   const handleSubmit = async (e) => {
     e.preventDefault();
     setSubmitting(true);
-
-    const form = e.currentTarget;
-    const formData = new FormData(form);
-    files.forEach((f) => formData.append("sitePictures", f.file));
-
+    setError("");
     try {
-      // Your API route
-      // await fetch("/api/contact", { method: "POST", body: formData });
-      await new Promise((r) => setTimeout(r, 1800)); // ← remove this line when wired up
+      await sendEnquiry(
+        new FormData(e.currentTarget),
+        files.map((f) => f.file),
+      );
       setSubmitted(true);
+    } catch (err) {
+      setError(err.message);
     } finally {
       setSubmitting(false);
     }
@@ -301,7 +302,11 @@ export default function Contact() {
                       </div>
                     )}
                   </div>
-
+                  {error && (
+                    <p role="alert" className="text-sm text-red-300">
+                      {error}
+                    </p>
+                  )}
                   {/* Submit */}
                   <button
                     type="submit"

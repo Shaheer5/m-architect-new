@@ -1,7 +1,7 @@
 export const metadata = {
   title: "Our Process - M-Architect Pvt. Ltd",
   description:
-    "Pakistan-based Design & Build consultancy delivering integrated architectural, interior, and construction solutions. Established 2019.",
+    "Pakistan-based Design & Build construction company delivering integrated architectural, interior, and construction solutions. Established 2019.",
   keywords: "architecture, interior design, design build, Pakistan, Saudi Arabia, construction",
 };
 

@@ -2,7 +2,9 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { ArrowLeft, ArrowRight, MapPin, Calendar, Ruler, Clock, User, Tag, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, MapPin, Calendar, Ruler, Clock, User, Tag } from "lucide-react";
+import ProjectCTA from "@/components/ProjectCTA";
+import Lightbox from "@/components/Lightbox";
 
 // ── Status badge color
 function statusBadge(status) {
@@ -11,64 +13,6 @@ function statusBadge(status) {
   return "bg-wood-100 text-wood-600";
 }
 
-// ── Full-screen lightbox
-function Lightbox({ images, activeIndex, onClose, onNav }) {
-  return (
-    <div
-      className="fixed inset-0 z-50 bg-wood-950/95 backdrop-blur-sm flex flex-col items-center justify-center"
-      onClick={onClose}
-    >
-      {/* Close */}
-      <button
-        onClick={onClose}
-        className="absolute top-5 right-5 w-10 h-10 rounded-full border border-wood-600 flex items-center justify-center text-wood-300 hover:text-cream hover:border-wood-400 transition-colors"
-      >
-        <X size={18} />
-      </button>
-
-      {/* Image */}
-      <div
-        className="relative max-w-5xl w-full mx-6 rounded-2xl overflow-hidden shadow-2xl"
-        onClick={(e) => e.stopPropagation()}
-      >
-        <img
-          src={images[activeIndex].src}
-          alt={images[activeIndex].label}
-          className="w-full max-h-[75vh] object-contain bg-wood-900"
-          onError={(e) => {
-            e.target.parentElement.style.background = "linear-gradient(135deg,#2c1a12,#8f5a34)";
-            e.target.style.display = "none";
-          }}
-        />
-        {/* Label */}
-        <div className="absolute bottom-0 inset-x-0 bg-wood-950/70 backdrop-blur-sm px-6 py-3">
-          <span className="text-xs font-mono text-sand-300 tracking-widest uppercase">{images[activeIndex].label}</span>
-        </div>
-      </div>
-
-      {/* Nav arrows */}
-      <div className="flex items-center gap-4 mt-6" onClick={(e) => e.stopPropagation()}>
-        <button
-          onClick={() => onNav(-1)}
-          disabled={activeIndex === 0}
-          className="w-10 h-10 rounded-full border border-wood-600 flex items-center justify-center text-wood-300 hover:text-cream hover:border-wood-400 disabled:opacity-30 transition-colors"
-        >
-          <ArrowLeft size={16} />
-        </button>
-        <span className="font-mono text-xs text-wood-500">
-          {activeIndex + 1} / {images.length}
-        </span>
-        <button
-          onClick={() => onNav(1)}
-          disabled={activeIndex === images.length - 1}
-          className="w-10 h-10 rounded-full border border-wood-600 flex items-center justify-center text-wood-300 hover:text-cream hover:border-wood-400 disabled:opacity-30 transition-colors"
-        >
-          <ArrowRight size={16} />
-        </button>
-      </div>
-    </div>
-  );
-}
 
 export default function ProjectPageClient({ project, prev, next }) {
   const [lightbox, setLightbox] = useState(null); // index or null
@@ -103,7 +47,7 @@ export default function ProjectPageClient({ project, prev, next }) {
               <ArrowLeft size={16} className="group-hover:-translate-x-0.5 transition-transform" />
               <span className="text-sm font-medium">Back</span>
             </Link>
-            <a href="#" className="flex items-center gap-3 group">
+            <a href="/" className="flex items-center gap-3 group">
               {/* Logo */}
               <img src="/images/Marchitect-logo.webp" alt="M-Architect Logo" className="w-10 h-10 object-contain" />
 
@@ -358,6 +302,7 @@ export default function ProjectPageClient({ project, prev, next }) {
               <div />
             )}
           </div>
+          <ProjectCTA category={project.category} />
         </div>
       </main>
     </>
